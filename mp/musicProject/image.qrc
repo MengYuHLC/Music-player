@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>close.jpg</file>
+        <file>style.qss</file>
+        <file>孤独摇滚！.png</file>
+        <file>昏 睡 虎 鲸.jpg</file>
+    </qresource>
+</RCC>

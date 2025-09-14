@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>孤独摇滚！.png</file>
+        <file>昏 睡 虎 鲸.jpg</file>
+        <file>关闭 (2).png</file>
+        <file>tabea-soiron-evergreenqveen-witch-attic-reference.jpg</file>
+        <file>播放 (1).png</file>
+        <file>搜索.png</file>
+        <file>暂停.png</file>
+        <file>喜欢1.png</file>
+        <file>喜欢2.png</file>
+        <file>form_style.qss</file>
+        <file>style.qss</file>
+        <file>music.qss</file>
+        <file>水母.jfif</file>
+        <file>爱心1.png</file>
+        <file>爱心2.png</file>
+    </qresource>
+    <qresource prefix="/image"/>
+    <qresource prefix="/qss"/>
+</RCC>

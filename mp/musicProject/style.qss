@@ -1,0 +1,14 @@
+
+#centralwidget
+{
+    border: 2px solid gray;
+    background: white;
+    border-radius: 15px;
+
+    background-image: url(:/孤独摇滚！.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+

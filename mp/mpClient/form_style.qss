@@ -1,0 +1,13 @@
+#centralwidget
+{
+
+    background-image: url(:/tabea-soiron-evergreenqveen-witch-attic-reference.jpg);
+
+    border: 2px solid gray;
+    border-radius: 15px;
+
+
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
